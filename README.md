@@ -6,6 +6,7 @@
 **Affiliation:** Department of Mathematics and Statistics, Manipal University Jaipur  
 **Recognition:** **Best Poster Award**, ICEWSTEAM 2025 (Sponsored by ACS & IOP Publishing)  
 **Prior Archival Record (Zenodo):** [10.5281/zenodo.15624440](https://doi.org/10.5281/zenodo.15624440)  
+**Live Interactive Platform:** [Atreya21.github.io/kaprekar](https://Atreya21.github.io/kaprekar/)  
 **Status:** Extended Manuscript Under Peer Review  
 
 ---
