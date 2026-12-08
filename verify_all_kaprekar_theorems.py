@@ -163,6 +163,8 @@ def main() -> None:
     print(f"[Theorem 2] x=1..100 instances={total_inst} {fam_totals}, invalid={invalid}, distinct={distinct_total}")
     print(f"[Theorem 3] x=1..100 C∩D overlaps={cd_overlaps} (expected 11 at x=9,18,...,99)")
     print(f"[Theorem 4] x=1..100 generating-function mismatches={t4_mismatches}")
+    sum_80 = sum(count_parametric_fixed_points(x)["N_param"] for x in range(1, 81))
+    print(f"[OEIS A099009] x=1..80 sum N_param(x)={sum_80} non-zero FPs (+0 => {sum_80 + 1} total terms)")
 
     # Asymptotic convergence check
     print("[Theorem 4] Asymptotic ratio N_param(x) / (x^3 / 1296):")

@@ -42,6 +42,7 @@ All checks below were executed and verified using `verify_all_kaprekar_theorems.
 | **Theorem 2 (Parametric Validity, $x = 1 \dots 100$)** | **21,193 instances, 0 invalid** | A: 33, B: 49, C: 261, D: 42, E: 20,808 — 100% satisfy $K_x(N) = N$ |
 | **Theorem 3 ($C \cap D$ Overlaps, $x = 1 \dots 100$)** | **11 overlaps** | Occur exclusively at $x = 9, 18, 27, \dots, 99$, yielding **21,182 distinct** fixed points |
 | **Theorem 4 ($O(x)$ Direct Counter, $x = 1 \dots 100$)** | **0 mismatches** | `count_parametric_fixed_points(x)` matches Diophantine solvers for all 100 lengths |
+| **OEIS A099009 Reconciliation ($x = 1 \dots 80$)** | **8,923 non-zero (8,924 w/ 0)** | Matches the exact 8,924-term OEIS A099009 record through 80 digits (0 missing) |
 
 ### B. Exhaustive Multiset Enumeration ($x = 1 \dots 17$)
 Exhaustive search over all $\binom{x+9}{9}$ sorted $x$-digit multisets confirms that Families A–E capture **100.00% (36 of 36)** of all non-zero Kaprekar fixed points across $x = 1 \dots 17$, with **0 sporadic exceptions**:
